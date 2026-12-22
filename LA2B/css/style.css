@@ -1,0 +1,21 @@
+
+$cssPath = Join-Path (Get-Location) "css/style.css"
+
+Get-ChildItem -Path . -Recurse -Filter "*.html" | ForEach-Object {
+    $file = $_
+    $relativePath = [System.IO.Path]::GetRelativePath(
+        $file.DirectoryName,
+        $cssPath
+    ).Replace("\", "/")
+
+    $content = Get-Content $file.FullName -Raw
+
+    if ($content -match '</head>' -and $content -notmatch [regex]::Escape($relativePath)) {
+        $link = "<link rel=`"stylesheet`" href=`"$relativePath`">"
+        $content = $content -replace '(?i)</head>', "$link`r`n</head>"
+        Set-Content $file.FullName $content -Encoding UTF8
+        Write-Host "Connected: $($file.FullName)" -ForegroundColor Green
+    }
+}
+
+Write-Host "SEMUA HTML SELESAI DISAMBUNGKAN!" -ForegroundColor Yellow
