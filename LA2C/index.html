@@ -1,146 +1,56 @@
-
-<```html
 <!doctype html>
 <html lang="ms">
-
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-
-  <title>Akademik — Info JTMK</title>
-
+  <title>Utama — Info JTMK</title>
   <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
-
   <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
-
-  <style>
-    .hero {
-      background: linear-gradient(120deg, #0d6efd, #075985);
-    }
-
-    .stat {
-      font-size: 2rem;
-      font-weight: bold;
-    }
-
-    .card-lift {
-      transition: transform 0.2s;
-    }
-
-    .card-lift:hover {
-      transform: translateY(-5px);
-    }
-
-    .icon-box {
-      width: 50px;
-      height: 50px;
-      display: flex;
-      align-items: center;
-      justify-content: center;
-      border-radius: 12px;
-      font-size: 1.5rem;
-    }
-  </style>
+  <link rel="stylesheet" href="css/style.css">
 </head>
-
 <body>
+  <a class="visually-hidden-focusable" href="#kandungan">Langkau ke kandungan</a>
 
-  <a class="visually-hidden-focusable" href="#kandungan">
-    Langkau ke kandungan
-  </a>
-
-  <!-- NAVBAR -->
   <nav class="navbar navbar-expand-lg bg-primary sticky-top shadow-sm" data-bs-theme="dark">
     <div class="container">
-
-      <a class="navbar-brand fw-bold" href="index.html">
-        <i class="bi bi-cpu-fill me-1"></i> Info JTMK
-      </a>
-
-      <button class="navbar-toggler" type="button"
-        data-bs-toggle="collapse" data-bs-target="#menuUtama"
-        aria-controls="menuUtama" aria-expanded="false"
-        aria-label="Buka menu">
-
+      <a class="navbar-brand fw-bold" href="index.html"><i class="bi bi-cpu-fill me-1"></i> Info JTMK</a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#menuUtama"
+        aria-controls="menuUtama" aria-expanded="false" aria-label="Buka menu">
         <span class="navbar-toggler-icon"></span>
       </button>
-
       <div class="collapse navbar-collapse" id="menuUtama">
-
         <ul class="navbar-nav ms-auto mb-2 mb-lg-0">
-
-          <li class="nav-item">
-            <a class="nav-link" href="index.html">Utama</a>
-          </li>
-
-          <li class="nav-item">
-            <a class="nav-link active" aria-current="page" href="akademik.html">Akademik</a>
-          </li>
-
-          <li class="nav-item">
-            <a class="nav-link" href="galeri.html">Galeri</a>
-          </li>
-
-          <li class="nav-item">
-            <a class="nav-link" href="daftar.html">Daftar Minat</a>
-          </li>
-
-          <li class="nav-item">
-            <a class="nav-link" href="tentang.html">Tentang Kami</a>
-          </li>
-
+          <li class="nav-item"><a class="nav-link active" aria-current="page" href="index.html">Utama</a></li>
+          <li class="nav-item"><a class="nav-link" href="akademik.html">Akademik</a></li>
+          <li class="nav-item"><a class="nav-link" href="galeri.html">Galeri</a></li>
+          <li class="nav-item"><a class="nav-link" href="daftar.html">Daftar Minat</a></li>
+          <li class="nav-item"><a class="nav-link" href="tentang.html">Tentang Kami</a></li>
         </ul>
       </div>
     </div>
   </nav>
 
   <main id="kandungan">
-
     <!-- HERO -->
     <header class="hero text-white">
       <div class="container py-5">
-
         <div class="row align-items-center g-4 py-lg-4">
-
           <div class="col-12 col-lg-7">
-
-            <span class="badge text-bg-warning mb-3">
-              Politeknik Seberang Perai
-            </span>
-
-            <h1 class="display-5 fw-bold">
-              Jabatan Teknologi Maklumat &amp; Komunikasi
-            </h1>
-
-            <p class="lead opacity-75 mt-4">
-              Melahirkan graduan ICT yang mahir secara hands-on dalam
-              rangkaian, perisian dan pembangunan aplikasi.
+            <span class="badge text-bg-warning mb-3">Politeknik Seberang Perai</span>
+            <h1 class="display-5 fw-bold">Jabatan Teknologi Maklumat &amp; Komunikasi</h1>
+            <p class="lead opacity-75 mb-4">
+              Melahirkan graduan ICT yang mahir secara hands-on dalam rangkaian,
+              perisian dan pembangunan aplikasi.
             </p>
-
             <div class="d-flex flex-wrap gap-2">
-
-              <a href="daftar.html" class="btn btn-light btn-lg">
-                <i class="bi bi-pencil-square"></i>
-                Daftar Minat
-              </a>
-
-              <a href="tentang.html" class="btn btn-outline-light btn-lg">
-                <i class="bi bi-info-circle"></i>
-                Hubungi Kami
-              </a>
-
+              <a href="akademik.html" class="btn btn-light btn-lg"><i class="bi bi-mortarboard"></i> Lihat Program</a>
+              <a href="tentang.html#hubungi" class="btn btn-outline-light btn-lg"><i class="bi bi-telephone"></i> Hubungi Kami</a>
             </div>
           </div>
-
           <div class="col-12 col-lg-5">
-
-            <img src="img/galeri/hero-jtmk.jpg"
-              alt="Ilustrasi Jabatan Teknologi Maklumat dan Komunikasi"
-              class="img-fluid rounded-4 shadow-lg"
-              width="1200" height="750">
-
+            <img src="img/galeri/hero-jtmk.jpg" alt="Jabatan Teknologi Maklumat dan Komunikasi"
+              width="1200" height="750" class="img-fluid rounded-4 shadow-lg">
           </div>
-
         </div>
       </div>
     </header>
@@ -148,194 +58,88 @@
     <!-- STATS -->
     <section class="py-5">
       <div class="container">
-
         <div class="row g-3 text-center">
-
-          <div class="col-6 col-md-3">
-            <div class="card h-100 border-0 shadow-sm p-3">
-              <div class="stat text-primary">2</div>
-              <small class="text-body-secondary">Trek Pengajian</small>
-            </div>
-          </div>
-
-          <div class="col-6 col-md-3">
-            <div class="card h-100 border-0 shadow-sm p-3">
-              <div class="stat text-primary">6</div>
-              <small class="text-body-secondary">Semester (3 tahun)</small>
-            </div>
-          </div>
-
-          <div class="col-6 col-md-3">
-            <div class="card h-100 border-0 shadow-sm p-3">
-              <div class="stat text-primary">50+</div>
-              <small class="text-body-secondary">Pensyarah</small>
-            </div>
-          </div>
-
-          <div class="col-6 col-md-3">
-            <div class="card h-100 border-0 shadow-sm p-3">
-              <div class="stat text-primary">1,200+</div>
-              <small class="text-body-secondary">Pelajar</small>
-            </div>
-          </div>
-
+          <div class="col-6 col-md-3"><div class="card h-100 border-0 shadow-sm p-3"><div class="stat text-primary">2</div><small class="text-body-secondary">Trek pengajian</small></div></div>
+          <div class="col-6 col-md-3"><div class="card h-100 border-0 shadow-sm p-3"><div class="stat text-primary">6</div><small class="text-body-secondary">Semester (3 tahun)</small></div></div>
+          <div class="col-6 col-md-3"><div class="card h-100 border-0 shadow-sm p-3"><div class="stat text-primary">50+</div><small class="text-body-secondary">Pensyarah</small></div></div>
+          <div class="col-6 col-md-3"><div class="card h-100 border-0 shadow-sm p-3"><div class="stat text-primary">1,200+</div><small class="text-body-secondary">Pelajar</small></div></div>
         </div>
       </div>
     </section>
 
     <!-- WHY JTMK -->
-    <section class="py-5 bg-light">
+    <section class="py-5 bg-body-tertiary">
       <div class="container">
-
         <div class="text-center mb-5">
           <h2 class="fw-bold">Kenapa pilih JTMK?</h2>
-          <p class="text-body-secondary">
-            Membina kemahiran teknologi untuk masa hadapan.
-          </p>
+          <p class="lead text-body-secondary">Membina kemahiran teknologi untuk masa hadapan.</p>
         </div>
-
         <div class="row g-4">
-
           <div class="col-12 col-md-6 col-lg-3">
-            <div class="card h-100 border-0 shadow-sm p-3">
-              <div class="icon-box bg-primary-subtle text-primary mb-3">
-                <i class="bi bi-tools"></i>
-              </div>
-              <h3 class="h5 fw-bold">Hands-on</h3>
-              <p class="text-body-secondary">
-                Pembelajaran secara praktikal menggunakan peralatan dan teknologi ICT.
-              </p>
-            </div>
+            <div class="card h-100 border-0 shadow-sm card-lift"><div class="card-body">
+              <i class="bi bi-tools fs-1 text-primary"></i><h3 class="h5 mt-3">Pembelajaran Praktikal</h3>
+              <p class="mb-0 text-body-secondary">Pembelajaran secara praktikal menggunakan peralatan dan teknologi ICT.</p>
+            </div></div>
           </div>
-
           <div class="col-12 col-md-6 col-lg-3">
-            <div class="card h-100 border-0 shadow-sm p-3">
-              <div class="icon-box bg-success-subtle text-success mb-3">
-                <i class="bi bi-diagram-3"></i>
-              </div>
-              <h3 class="h5 fw-bold">Dua Trek</h3>
-              <p class="text-body-secondary">
-                Pilihan bidang Sistem Rangkaian dan Perisian.
-              </p>
-            </div>
+            <div class="card h-100 border-0 shadow-sm card-lift"><div class="card-body">
+              <i class="bi bi-diagram-3 fs-1 text-success"></i><h3 class="h5 mt-3">Dua Trek</h3>
+              <p class="mb-0 text-body-secondary">Pilihan bidang Sistem Rangkaian dan Perisian.</p>
+            </div></div>
           </div>
-
           <div class="col-12 col-md-6 col-lg-3">
-            <div class="card h-100 border-0 shadow-sm p-3">
-              <div class="icon-box bg-warning-subtle text-warning mb-3">
-                <i class="bi bi-award"></i>
-              </div>
-              <h3 class="h5 fw-bold">Pensijilan</h3>
-              <p class="text-body-secondary">
-                Peluang meningkatkan kemahiran dan pengetahuan dalam bidang ICT.
-              </p>
-            </div>
+            <div class="card h-100 border-0 shadow-sm card-lift"><div class="card-body">
+              <i class="bi bi-patch-check fs-1 text-warning"></i><h3 class="h5 mt-3">Pensijilan</h3>
+              <p class="mb-0 text-body-secondary">Peluang meningkatkan kemahiran dan pengetahuan dalam bidang ICT.</p>
+            </div></div>
           </div>
-
           <div class="col-12 col-md-6 col-lg-3">
-            <div class="card h-100 border-0 shadow-sm p-3">
-              <div class="icon-box bg-info-subtle text-info mb-3">
-                <i class="bi bi-briefcase"></i>
-              </div>
-              <h3 class="h5 fw-bold">Kerjaya</h3>
-              <p class="text-body-secondary">
-                Persediaan untuk peluang kerjaya dalam industri teknologi.
-              </p>
-            </div>
+            <div class="card h-100 border-0 shadow-sm card-lift"><div class="card-body">
+              <i class="bi bi-building fs-1 text-danger"></i><h3 class="h5 mt-3">Kemudahan</h3>
+              <p class="mb-0 text-body-secondary">Persekitaran pembelajaran dan kemudahan makmal untuk latihan ICT.</p>
+            </div></div>
           </div>
-
         </div>
       </div>
     </section>
 
-    <!-- TRACK CARDS -->
+    <!-- TRACKS -->
     <section class="py-5">
       <div class="container">
-
-        <h2 class="text-center fw-bold mb-5">
-          Trek Pengajian Diploma Teknologi Maklumat
-        </h2>
-
+        <h2 class="text-center fw-bold mb-5">Trek Pengajian Diploma Teknologi Maklumat</h2>
         <div class="row g-4">
-
-          <!-- NETWORK -->
           <div class="col-12 col-lg-6">
-
             <div class="card h-100 border-primary-subtle shadow-sm card-lift">
-
               <div class="ratio ratio-16x9">
-                <img src="img/galeri/trek-rangkaian.jpg"
-                  class="card-img-top object-fit-cover"
-                  alt="Trek Sistem Rangkaian"
-                  width="1200" height="750"
-                  loading="lazy">
+                <img src="img/galeri/trek-rangkaian.jpg" class="card-img-top object-fit-cover"
+                  alt="Trek Sistem Rangkaian" width="1200" height="750" loading="lazy">
               </div>
-
               <div class="card-body p-4">
-
                 <div class="d-flex align-items-center gap-3 mb-3">
-
-                  <span class="icon-box bg-primary-subtle text-primary">
-                    <i class="bi bi-hdd-network-fill"></i>
-                  </span>
-
+                  <span class="icon-box bg-primary-subtle text-primary"><i class="bi bi-hdd-network"></i></span>
                   <h3 class="h4 mb-0">Sistem Rangkaian</h3>
-
                 </div>
-
-                <p class="text-body-secondary">
-                  Membina, mengurus dan melindungi rangkaian komputer
-                  serta infrastruktur teknologi maklumat.
-                </p>
-
-                <a href="akademik.html#rangkaian"
-                  class="btn btn-outline-primary">
-                  Ketahui lanjut
-                </a>
-
+                <p class="text-body-secondary">Membina, mengurus dan melindungi rangkaian komputer serta infrastruktur teknologi maklumat.</p>
+                <a href="akademik.html" class="btn btn-outline-primary">Ketahui lanjut</a>
               </div>
             </div>
           </div>
-
-          <!-- SOFTWARE -->
           <div class="col-12 col-lg-6">
-
             <div class="card h-100 border-success-subtle shadow-sm card-lift">
-
               <div class="ratio ratio-16x9">
-                <img src="img/galeri/trek-perisian.jpg"
-                  class="card-img-top object-fit-cover"
-                  alt="Trek Perisian dan Pembangunan Aplikasi"
-                  width="1200" height="750"
-                  loading="lazy">
+                <img src="img/galeri/trek-perisian.jpg" class="card-img-top object-fit-cover"
+                  alt="Trek Perisian dan Pembangunan Aplikasi" width="1200" height="750" loading="lazy">
               </div>
-
               <div class="card-body p-4">
-
                 <div class="d-flex align-items-center gap-3 mb-3">
-
-                  <span class="icon-box bg-success-subtle text-success">
-                    <i class="bi bi-code-slash"></i>
-                  </span>
-
+                  <span class="icon-box bg-success-subtle text-success"><i class="bi bi-code-slash"></i></span>
                   <h3 class="h4 mb-0">Perisian &amp; Pembangunan Aplikasi</h3>
-
                 </div>
-
-                <p class="text-body-secondary">
-                  Membangunkan aplikasi web dan mudah alih,
-                  pangkalan data dan perisian.
-                </p>
-
-                <a href="akademik.html#perisian"
-                  class="btn btn-outline-success">
-                  Ketahui lanjut
-                </a>
-
+                <p class="text-body-secondary">Membangunkan aplikasi web dan mudah alih, pangkalan data dan perisian.</p>
+                <a href="akademik.html" class="btn btn-outline-success">Ketahui lanjut</a>
               </div>
             </div>
           </div>
-
         </div>
       </div>
     </section>
@@ -343,99 +147,46 @@
     <!-- CTA -->
     <section class="py-5">
       <div class="container">
-
         <div class="p-4 p-md-5 rounded-4 text-center text-white hero">
-
-          <img src="img/galeri/profil-jtmk.jpg"
-            class="rounded-circle object-fit-cover border border-4 border-white shadow mb-3"
-            alt="Warga JTMK"
-            width="120" height="120"
-            loading="lazy">
-
+          <img src="img/galeri/tentang-jabatan.jpg" alt="Warga Jabatan Teknologi Maklumat dan Komunikasi"
+            width="120" height="120" loading="lazy"
+            class="rounded-circle object-fit-cover border border-4 border-white shadow mb-3">
           <h2 class="fw-bold">Berminat dengan program kami?</h2>
-
-          <p class="opacity-75">
-            Isi borang minat dan kami akan menghubungi anda.
-          </p>
-
-          <a href="daftar.html" class="btn btn-warning btn-lg fw-semibold">
-            <i class="bi bi-pencil-square"></i>
-            Daftar Minat
-          </a>
-
+          <p class="opacity-75">Isi borang minat dan ketahui lebih lanjut tentang program JTMK.</p>
+          <a href="daftar.html" class="btn btn-warning btn-lg fw-semibold"><i class="bi bi-pencil-square"></i> Daftar Minat</a>
         </div>
       </div>
     </section>
-
   </main>
 
-  <!-- FOOTER -->
   <footer class="pt-5 pb-3 bg-dark text-white-50">
-
     <div class="container">
-
       <div class="row g-4">
-
         <div class="col-12 col-md-6 col-lg-4">
-
-          <h2 class="h5 text-white">
-            <i class="bi bi-cpu-fill"></i> Info JTMK
-          </h2>
-
-          <p class="small">
-            Jabatan Teknologi Maklumat &amp; Komunikasi,
-            Politeknik Seberang Perai.
-          </p>
-
+          <h2 class="h5 text-white"><i class="bi bi-cpu-fill"></i> Info JTMK</h2>
+          <p class="small">Jabatan Teknologi Maklumat &amp; Komunikasi, Politeknik Seberang Perai.</p>
         </div>
-
         <div class="col-6 col-md-3 col-lg-4">
-
           <h2 class="h6 text-white">Pautan</h2>
-
           <ul class="list-unstyled small">
-
-            <li><a href="akademik.html" class="link-light">Akademik</a></li>
-            <li><a href="galeri.html" class="link-light">Galeri</a></li>
-            <li><a href="daftar.html" class="link-light">Daftar Minat</a></li>
-
+            <li><a href="akademik.html">Akademik</a></li>
+            <li><a href="galeri.html">Galeri</a></li>
+            <li><a href="daftar.html">Daftar Minat</a></li>
           </ul>
-
         </div>
-
         <div class="col-6 col-md-3 col-lg-4">
-
           <h2 class="h6 text-white">Hubungi</h2>
-
           <ul class="list-unstyled small">
-
-            <li>
-              <i class="bi bi-telephone"></i>
-              <a href="tel:+6045383322" class="link-light">04-5383322</a>
-            </li>
-
-            <li>
-              <i class="bi bi-geo-alt"></i>
-              14000 Permatang Pauh, Pulau Pinang
-            </li>
-
+            <li><i class="bi bi-telephone"></i> <a href="tel:+6045383322">04-5383322</a></li>
+            <li><i class="bi bi-geo-alt"></i> 14000 Permatang Pauh, Pulau Pinang</li>
           </ul>
-
         </div>
-
       </div>
-
       <hr class="border-secondary">
-
-      <p class="small mb-0">
-        © 2026 Info JTMK · Politeknik Seberang Perai
-      </p>
-
+      <p class="small mb-0">© 2026 Info JTMK · Politeknik Seberang Perai</p>
     </div>
   </footer>
 
   <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
-
 </body>
 </html>
-

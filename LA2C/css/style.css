@@ -62,7 +62,7 @@ footer a:hover {
 
 .card-lift:hover {
     transform: translateY(-4px);
-    box-shadow: 0 0.75rem 1.5rem rgba(0, 0, 0, 0, 12) !important;
+    box-shadow: 0 0.75rem 1.5rem rgba(0, 0, 0, 0.12) !important;
 }
 
 a[href^="tel:"] {
